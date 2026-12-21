@@ -1,0 +1,263 @@
+{
+  "followStartDistance": 7,
+  "followStopDistance": 2.5,
+  "teleportDistance": 12,
+  "wanderRadius": 10,
+  "proactiveHostileTargeting": true,
+  "protectFromOwnerDamage": true,
+  "protectAlliesFromFriendlyFire": true,
+  "undeadSunlightProtection": true,
+  "safeCreeperExplosion": true,
+  "preventEndermanRandomTeleport": true,
+  "showActionBarFeedback": true,
+  "showHeartParticlesOnHeal": true,
+  "requireSneakToToggleMode": false,
+  "mobs": {
+    "minecraft:zombie": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:rotten_flesh"
+      ],
+      "tameChance": 0.35,
+      "healAmount": 6,
+      "tamedMaxHealth": 30
+    },
+    "minecraft:husk": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:rotten_flesh"
+      ],
+      "tameChance": 0.35,
+      "healAmount": 6,
+      "tamedMaxHealth": 32
+    },
+    "minecraft:drowned": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:rotten_flesh",
+        "minecraft:copper_ingot"
+      ],
+      "tameChance": 0.3,
+      "healAmount": 6,
+      "tamedMaxHealth": 30
+    },
+    "minecraft:skeleton": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:bone"
+      ],
+      "tameChance": 0.33,
+      "healAmount": 6,
+      "tamedMaxHealth": 28
+    },
+    "minecraft:stray": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:bone"
+      ],
+      "tameChance": 0.3,
+      "healAmount": 6,
+      "tamedMaxHealth": 28
+    },
+    "minecraft:bogged": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:bone",
+        "minecraft:brown_mushroom"
+      ],
+      "tameChance": 0.3,
+      "healAmount": 6,
+      "tamedMaxHealth": 24
+    },
+    "minecraft:wither_skeleton": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:coal",
+        "minecraft:bone"
+      ],
+      "tameChance": 0.22,
+      "healAmount": 8,
+      "tamedMaxHealth": 40
+    },
+    "minecraft:creeper": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:gunpowder"
+      ],
+      "tameChance": 0.25,
+      "healAmount": 6,
+      "tamedMaxHealth": 26
+    },
+    "minecraft:spider": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:string",
+        "minecraft:spider_eye"
+      ],
+      "tameChance": 0.38,
+      "healAmount": 5,
+      "tamedMaxHealth": 26
+    },
+    "minecraft:cave_spider": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:spider_eye",
+        "minecraft:string"
+      ],
+      "tameChance": 0.32,
+      "healAmount": 5,
+      "tamedMaxHealth": 22
+    },
+    "minecraft:enderman": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:ender_pearl"
+      ],
+      "tameChance": 0.2,
+      "healAmount": 10,
+      "tamedMaxHealth": 50
+    },
+    "minecraft:blaze": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:blaze_rod",
+        "minecraft:blaze_powder"
+      ],
+      "tameChance": 0.22,
+      "healAmount": 8,
+      "tamedMaxHealth": 32
+    },
+    "minecraft:breeze": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:breeze_rod"
+      ],
+      "tameChance": 0.25,
+      "healAmount": 8,
+      "tamedMaxHealth": 36
+    },
+    "minecraft:witch": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:glowstone_dust",
+        "minecraft:redstone",
+        "minecraft:glass_bottle"
+      ],
+      "tameChance": 0.25,
+      "healAmount": 6,
+      "tamedMaxHealth": 32
+    },
+    "minecraft:slime": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:slime_ball"
+      ],
+      "tameChance": 0.45,
+      "healAmount": 5,
+      "tamedMaxHealth": 24
+    },
+    "minecraft:magma_cube": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:magma_cream"
+      ],
+      "tameChance": 0.35,
+      "healAmount": 6,
+      "tamedMaxHealth": 28
+    },
+    "minecraft:phantom": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:phantom_membrane"
+      ],
+      "tameChance": 0.28,
+      "healAmount": 6,
+      "tamedMaxHealth": 26
+    },
+    "minecraft:pillager": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:emerald"
+      ],
+      "tameChance": 0.3,
+      "healAmount": 6,
+      "tamedMaxHealth": 32
+    },
+    "minecraft:vindicator": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:emerald"
+      ],
+      "tameChance": 0.25,
+      "healAmount": 8,
+      "tamedMaxHealth": 36
+    },
+    "minecraft:evoker": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:emerald",
+        "minecraft:totem_of_undying"
+      ],
+      "tameChance": 0.15,
+      "healAmount": 10,
+      "tamedMaxHealth": 40
+    },
+    "minecraft:piglin": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:gold_ingot",
+        "minecraft:porkchop"
+      ],
+      "tameChance": 0.35,
+      "healAmount": 6,
+      "tamedMaxHealth": 28
+    },
+    "minecraft:zombified_piglin": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:gold_nugget",
+        "minecraft:rotten_flesh"
+      ],
+      "tameChance": 0.4,
+      "healAmount": 6,
+      "tamedMaxHealth": 32
+    },
+    "minecraft:guardian": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:prismarine_shard",
+        "minecraft:cod"
+      ],
+      "tameChance": 0.25,
+      "healAmount": 6,
+      "tamedMaxHealth": 36
+    },
+    "minecraft:hoglin": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:crimson_fungus"
+      ],
+      "tameChance": 0.25,
+      "healAmount": 8,
+      "tamedMaxHealth": 45
+    },
+    "minecraft:ghast": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:ghast_tear"
+      ],
+      "tameChance": 0.2,
+      "healAmount": 8,
+      "tamedMaxHealth": 28
+    },
+    "minecraft:shulker": {
+      "enabled": true,
+      "tameItems": [
+        "minecraft:shulker_shell"
+      ],
+      "tameChance": 0.22,
+      "healAmount": 8,
+      "tamedMaxHealth": 40
+    }
+  }
+}

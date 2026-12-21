@@ -1,0 +1,10 @@
+{
+  "message.hostiletame.tamed": "%s has been tamed! Right-click to toggle Follow / Stay / Wander.",
+  "message.hostiletame.healed": "Healed %s (%s/%s HP)",
+  "message.hostiletame.mode_follow": "%s is now following you.",
+  "message.hostiletame.mode_stay": "%s is now staying in place.",
+  "message.hostiletame.mode_wander": "%s is now wandering nearby.",
+  "message.hostiletame.recalled": "Recalled %s tamed companion(s) to your location.",
+  "message.hostiletame.mode_bulk": "Updated %s nearby companion(s) to %s mode.",
+  "message.hostiletame.list_empty": "You have no loaded tamed hostile mobs nearby."
+}

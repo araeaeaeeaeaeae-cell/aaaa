@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "hostiletame",
+  "version": "${version}",
+  "name": "HostileTame",
+  "description": "Tame hostile Minecraft mobs using their own drops as food. Tamed mobs follow, stay, wander, defend you in combat, and heal with their drop items.",
+  "authors": [
+    "ModAuthor"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.hostiletame.HostileTameMod"
+    ]
+  },
+  "mixins": [
+    "hostiletame.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
